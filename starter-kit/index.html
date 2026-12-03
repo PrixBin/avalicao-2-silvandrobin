@@ -77,14 +77,59 @@
           </article>
         </div>
       </section>
-      <section class="secao" aria-labelledby="titulo-solicitacao">
+            <section class="secao" aria-labelledby="titulo-solicitacao">
         <div class="painel">
           <h2 id="titulo-solicitacao">Solicite seu ambiente</h2>
           <p class="apoio">
             Os cinco primeiros campos são obrigatórios. A descrição é opcional.
           </p>
-          <!-- A COMPLETAR: construir o formulário com os seis campos e o botão de envio. -->
-          <!-- Os estilos .formulario, .campo e .enviar já estão disponíveis no CSS. -->
+
+          <form class="formulario" action="#" method="post">
+
+            <!-- Campo 1: Nome (obrigatório) -->
+            <div class="campo">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" required />
+            </div>
+
+            <!-- Campo 2: E-mail (obrigatório) -->
+            <div class="campo">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+
+            <!-- Campo 3: Nome da aplicação (obrigatório) -->
+            <div class="campo">
+              <label for="aplicacao">Nome da aplicação</label>
+              <input type="text" id="aplicacao" name="aplicacao" required />
+            </div>
+
+            <!-- Campo 4: Ambiente (obrigatório) -->
+            <div class="campo">
+              <label for="ambiente">Ambiente</label>
+              <select id="ambiente" name="ambiente" required>
+                <option value="">Selecione</option>
+                <option value="desenvolvimento">Desenvolvimento</option>
+                <option value="homologacao">Homologação</option>
+                <option value="producao">Produção</option>
+              </select>
+            </div>
+
+            <!-- Campo 5: Data desejada (obrigatório) -->
+            <div class="campo">
+              <label for="data">Data desejada</label>
+              <input type="date" id="data" name="data" required />
+            </div>
+
+            <!-- Campo 6: Descrição (opcional, sem required) -->
+            <div class="campo">
+              <label for="descricao">Descrição (opcional)</label>
+              <textarea id="descricao" name="descricao" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="enviar">Solicitar ambiente</button>
+
+          </form>
 
         </div>
       </section>
